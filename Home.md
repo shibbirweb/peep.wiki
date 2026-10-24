@@ -11,7 +11,11 @@ Peep shows what your PHP app is doing in a separate window: values you send with
 - [Version Support](Version-Support): Which PHP, Laravel, packages and operating systems each part supports and CI tests.
 - [Configuration](Configuration): peep.php, environment variables, Docker paths, and the bridges for apps without Laravel.
 - [The Viewer](The-Viewer): Cards, request groups, projects, filters, search, screens, pausing and settings.
-- [API Reference](API-Reference): Every method of peep(), and the Laravel additions.
+- [API Reference](API-Reference): How a card works, when nothing is sent, and every method of peep() at a glance.
+- [API Values](API-Values): Sending values: send, pass, raw, text, HTML, JSON, XML, tables, images, files and links, and how values are shown.
+- [API Inspecting](API-Inspecting): The card's look, callers and traces, exceptions, timing, counting, catching, pausing and stopping.
+- [API Control](API-Control): Sending less, turning Peep on and off, screens, notifications, SMS, and your own methods with macros.
+- [API Laravel](API-Laravel): The Laravel methods: query and watcher switches, models, mail, Context, ->peep() on Laravel classes and Blade.
 - [Laravel](Laravel): What Laravel shows with no code, the config, macros, Blade, mail and SMS.
 - [Query Debugging](Query-Debugging): Queries with bindings, slow and duplicate badges, and switching capture from the viewer.
 - [Plain PHP](Plain-PHP): Scripts and apps without a framework: errors, logs and dump().
@@ -21,8 +25,10 @@ Peep shows what your PHP app is doing in a separate window: values you send with
 - [Global Install](Global-Install): peep() in every script of a PHP install, without Composer.
 - [Mail and SMS](Mail-and-SMS): Catch the mail and SMS your app sends: SMTP, the peep mailer, Mailgun, Twilio and Vonage.
 - [Webhooks](Webhooks): Call your app back with signed Mailgun, Twilio and Vonage events.
+- [Logs](Logs): Your app's log files as colored entries, with exceptions, context trees, live watching and filters.
 - [Desktop App](Desktop-App): The viewer in its own window: display mode, tray, hotkey, notifications and updates.
 - [Finding Leftover Calls](Finding-Leftover-Calls): peep-clean, artisan peep:clean and the PHPStan rule.
+- [AI Agents](AI-Agents): Let an AI agent debug with Peep: the skill, vendor/bin/peep, the debug report and the MCP server.
 - [Troubleshooting](Troubleshooting): No cards, Docker, editor links, ports and failing webhooks.
 
 ## Working on Peep

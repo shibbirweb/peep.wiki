@@ -10,6 +10,10 @@
 - [Configuration](Configuration)
 - [The Viewer](The-Viewer)
 - [API Reference](API-Reference)
+- [API Values](API-Values)
+- [API Inspecting](API-Inspecting)
+- [API Control](API-Control)
+- [API Laravel](API-Laravel)
 - [Laravel](Laravel)
 - [Query Debugging](Query-Debugging)
 - [Plain PHP](Plain-PHP)
@@ -19,8 +23,10 @@
 - [Global Install](Global-Install)
 - [Mail and SMS](Mail-and-SMS)
 - [Webhooks](Webhooks)
+- [Logs](Logs)
 - [Desktop App](Desktop-App)
 - [Finding Leftover Calls](Finding-Leftover-Calls)
+- [AI Agents](AI-Agents)
 - [Troubleshooting](Troubleshooting)
 
 **Working on Peep**

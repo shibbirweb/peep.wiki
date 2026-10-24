@@ -42,4 +42,5 @@ The cards appear at once. Each call is one card; the calls of one request, job o
 - [Laravel](Laravel): queries, jobs, events and mail with no code, and switching query debugging from the viewer ([Query debugging](Query-Debugging)).
 - [API reference](API-Reference): every method of `peep()`.
 - [Mail and SMS](Mail-and-SMS) and [Webhooks](Webhooks): catch what your app sends and test its webhook handlers.
+- [AI agents](AI-Agents): let Claude Code, Codex, Cursor and other agents debug with Peep and report back.
 - [Version support](Version-Support): which PHP, Laravel and operating systems are covered.
